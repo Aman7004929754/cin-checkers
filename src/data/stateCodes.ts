@@ -1,0 +1,135 @@
+import type { StateCodeInfo } from '../types';
+
+/**
+ * Complete Ministry of Corporate Affairs (MCA) state & Union Territory codes
+ * used in positions 7–8 of the 21-character Indian CIN.
+ *
+ * Includes current codes as well as legacy/pre-bifurcation/pre-merger codes
+ * that still appear on active Indian company records on MCA21.
+ */
+export const STATE_CODES: Record<string, StateCodeInfo> = {
+  AN: { code: 'AN', name: 'Andaman and Nicobar Islands', roc: 'ROC Chennai', kind: 'ut' },
+  AP: {
+    code: 'AP',
+    name: 'Andhra Pradesh',
+    roc: 'ROC Vijayawada',
+    kind: 'state',
+    note: 'Pre-2014 registrations in Telangana may also carry AP.',
+  },
+  AR: { code: 'AR', name: 'Arunachal Pradesh', roc: 'ROC Guwahati', kind: 'state' },
+  AS: { code: 'AS', name: 'Assam', roc: 'ROC Guwahati', kind: 'state' },
+  BR: { code: 'BR', name: 'Bihar', roc: 'ROC Patna', kind: 'state' },
+  CG: {
+    code: 'CG',
+    name: 'Chhattisgarh',
+    roc: 'ROC Bilaspur',
+    kind: 'state',
+    note: 'Both CT and CG appear in MCA records for Chhattisgarh.',
+  },
+  CT: {
+    code: 'CT',
+    name: 'Chhattisgarh',
+    roc: 'ROC Bilaspur',
+    kind: 'state',
+    legacy: true,
+    replacedBy: 'CG',
+    note: 'Alternate/legacy MCA code for Chhattisgarh (alongside CG).',
+  },
+  CH: { code: 'CH', name: 'Chandigarh', roc: 'ROC Chandigarh', kind: 'ut' },
+  DD: {
+    code: 'DD',
+    name: 'Dadra & Nagar Haveli and Daman & Diu',
+    roc: 'ROC Ahmedabad',
+    kind: 'ut',
+  },
+  DN: {
+    code: 'DN',
+    name: 'Dadra and Nagar Haveli',
+    roc: 'ROC Ahmedabad',
+    kind: 'ut',
+    legacy: true,
+    replacedBy: 'DD',
+    note: 'Legacy code before the Jan 2020 merger with Daman & Diu (now DD).',
+  },
+  DL: { code: 'DL', name: 'Delhi (NCT)', roc: 'ROC Delhi', kind: 'ut' },
+  GA: { code: 'GA', name: 'Goa', roc: 'ROC Goa', kind: 'state' },
+  GJ: { code: 'GJ', name: 'Gujarat', roc: 'ROC Ahmedabad', kind: 'state' },
+  HP: { code: 'HP', name: 'Himachal Pradesh', roc: 'ROC Chandigarh', kind: 'state' },
+  HR: { code: 'HR', name: 'Haryana', roc: 'ROC Delhi', kind: 'state' },
+  JH: { code: 'JH', name: 'Jharkhand', roc: 'ROC Ranchi', kind: 'state' },
+  JK: { code: 'JK', name: 'Jammu and Kashmir', roc: 'ROC Jammu', kind: 'ut' },
+  KA: { code: 'KA', name: 'Karnataka', roc: 'ROC Bengaluru', kind: 'state' },
+  KL: { code: 'KL', name: 'Kerala', roc: 'ROC Ernakulam', kind: 'state' },
+  LA: { code: 'LA', name: 'Ladakh', roc: 'ROC Jammu', kind: 'ut' },
+  LD: { code: 'LD', name: 'Lakshadweep', roc: 'ROC Ernakulam', kind: 'ut' },
+  MH: { code: 'MH', name: 'Maharashtra', roc: 'ROC Mumbai / ROC Pune', kind: 'state' },
+  ML: { code: 'ML', name: 'Meghalaya', roc: 'ROC Shillong', kind: 'state' },
+  MN: { code: 'MN', name: 'Manipur', roc: 'ROC Guwahati', kind: 'state' },
+  MP: { code: 'MP', name: 'Madhya Pradesh', roc: 'ROC Gwalior', kind: 'state' },
+  MZ: { code: 'MZ', name: 'Mizoram', roc: 'ROC Guwahati', kind: 'state' },
+  NL: { code: 'NL', name: 'Nagaland', roc: 'ROC Guwahati', kind: 'state' },
+  OD: { code: 'OD', name: 'Odisha', roc: 'ROC Cuttack', kind: 'state' },
+  OR: {
+    code: 'OR',
+    name: 'Odisha',
+    roc: 'ROC Cuttack',
+    kind: 'state',
+    legacy: true,
+    replacedBy: 'OD',
+    note: 'Legacy code used before Orissa was officially renamed Odisha (OD) in 2011.',
+  },
+  PB: { code: 'PB', name: 'Punjab', roc: 'ROC Chandigarh', kind: 'state' },
+  PY: { code: 'PY', name: 'Puducherry', roc: 'ROC Puducherry', kind: 'ut' },
+  RJ: { code: 'RJ', name: 'Rajasthan', roc: 'ROC Jaipur', kind: 'state' },
+  SK: { code: 'SK', name: 'Sikkim', roc: 'ROC Sikkim', kind: 'state' },
+  TG: {
+    code: 'TG',
+    name: 'Telangana',
+    roc: 'ROC Hyderabad',
+    kind: 'state',
+    note: 'Standard Telangana abbreviation alongside TS in MCA records.',
+  },
+  TS: {
+    code: 'TS',
+    name: 'Telangana',
+    roc: 'ROC Hyderabad',
+    kind: 'state',
+    note: 'Widely used by MCA since 2014 alongside TG.',
+  },
+  TN: { code: 'TN', name: 'Tamil Nadu', roc: 'ROC Chennai / ROC Coimbatore', kind: 'state' },
+  TR: { code: 'TR', name: 'Tripura', roc: 'ROC Guwahati', kind: 'state' },
+  UK: { code: 'UK', name: 'Uttarakhand', roc: 'ROC Uttarakhand', kind: 'state' },
+  UA: {
+    code: 'UA',
+    name: 'Uttarakhand',
+    roc: 'ROC Uttarakhand',
+    kind: 'state',
+    legacy: true,
+    replacedBy: 'UK',
+    note: 'Legacy code used when the state was named Uttaranchal (pre-2007).',
+  },
+  UR: {
+    code: 'UR',
+    name: 'Uttarakhand',
+    roc: 'ROC Uttarakhand',
+    kind: 'state',
+    legacy: true,
+    replacedBy: 'UK',
+    note: 'Common alternate MCA code seen on Uttarakhand company CINs.',
+  },
+  UT: {
+    code: 'UT',
+    name: 'Uttarakhand',
+    roc: 'ROC Uttarakhand',
+    kind: 'state',
+    legacy: true,
+    replacedBy: 'UK',
+    note: 'Alternate/legacy MCA code seen on some Uttarakhand registrations.',
+  },
+  UP: { code: 'UP', name: 'Uttar Pradesh', roc: 'ROC Kanpur', kind: 'state' },
+  WB: { code: 'WB', name: 'West Bengal', roc: 'ROC Kolkata', kind: 'state' },
+};
+
+export const SORTED_STATE_CODES: StateCodeInfo[] = Object.values(STATE_CODES).sort((a, b) =>
+  a.name.localeCompare(b.name) || a.code.localeCompare(b.code)
+);
